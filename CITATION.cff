@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: SegReliability
-message: "If you use SegReliability, please cite the software and the associated methodological paper when available."
+message: "If you use SegReliability, please cite the software and the associated methodological paper when available. If you use the study data, also cite the Zenodo dataset (10.5281/zenodo.25565756)."
 type: software
 authors:
   - family-names: Cruz

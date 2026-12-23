@@ -1,6 +1,6 @@
 # Which notebook should I open?
 
-For a first look, start with the [two nuclei example](../examples/01_quickstart.ipynb). To check the paper, start with the data ZIP. You can answer most questions about the reported numbers without running a segmenter.
+For a first look, start with the [two nuclei example](../examples/01_quickstart.ipynb). To check the paper, download the [study data from Zenodo](https://doi.org/10.5281/zenodo.25565756). You can answer most questions about the reported numbers without running a segmenter.
 
 | Question | Notebook | Inputs |
 | --- | --- | --- |

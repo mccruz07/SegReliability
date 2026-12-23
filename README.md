@@ -16,7 +16,7 @@ SegReliability helps you find out which segmentation errors change your answer. 
 | Images and reference masks | [Plan a validation experiment](docs/VALIDATION.md) | A way to choose the errors and tolerances to test |
 | Object measurements from CellProfiler, Fiji, QuPath or another tool | [Pair your measurements](docs/MEASUREMENT_INPUTS.md) | A comparison by image, feature and measurement family |
 | A candidate model and independent reference images | [Test a cutoff](docs/VALIDATION.md#test-the-cutoff-on-new-images) | Coverage, reliability and a list of masks to inspect |
-| The companion data ZIP | [Recheck the study](notebooks/Recheck_the_study.ipynb) | Checks of the calibration, predictions and drug response estimates |
+| [The companion data ZIP](https://doi.org/10.5281/zenodo.25565756) | [Recheck the study](notebooks/Recheck_the_study.ipynb) | Checks of the calibration, predictions and drug response estimates |
 
 ## Try it locally
 
@@ -69,9 +69,9 @@ This writes masks and a manifest. Measure the original image with each mask usin
 
 ## Revisit the study
 
-*SegReliability estimates how accurately cells need to be segmented for quantitative microscopy* examines both image profiles and a nuclear translocation assay. Both drug responses remained detectable across 40 mask changes. Expanding or shrinking the nuclear boundaries by six pixels reduced the estimated effects by more than half. A mask can be good enough to detect a response and still give a misleading estimate of its size.
+The study examines both image profiles and a nuclear translocation assay. Both drug responses remained detectable across 40 mask changes. Expanding or shrinking the nuclear boundaries by six pixels reduced the estimated effects by more than half. A mask can be good enough to detect a response and still give a misleading estimate of its size.
 
-Use the [notebook guide](notebooks/README.md) to match figures to inputs. The study uses the **v1.1.0 data archive** and **0.1.1rc1 software**. These are separate version numbers. The [reproduction notes](docs/PAPER1_COMPATIBILITY.md) explain the study's scoring and calibration settings and when you need original images. The cutoffs in [data/paper1_contract](data/paper1_contract/) describe the study datasets. Check your own images before using a cutoff in a new assay.
+Use the [notebook guide](notebooks/README.md) to match figures to inputs. Download [`SegReliability_data_v1.1.1.zip`](https://doi.org/10.5281/zenodo.25565756) from Zenodo and use it with the Python package **0.1.1rc1**. The [reproduction notes](docs/PAPER1_COMPATIBILITY.md) explain the study's scoring and calibration settings and when you need original images. The cutoffs in [data/paper1_contract](data/paper1_contract/) describe the study datasets. Check your own images before using a cutoff in a new assay.
 
 ## Get help or contribute
 
@@ -80,5 +80,7 @@ Use the [notebook guide](notebooks/README.md) to match figures to inputs. The st
 ## Citation and license
 
 If you use SegReliability, cite Mario Costa Cruz, *SegReliability*, version 0.1.1rc1. GitHub can read the [citation file](CITATION.cff). Cite the dataset providers and measurement software you used as well.
+
+If you use the study data, cite Mario Costa Cruz, *What you measure dictates how accurately you must segment microscopy images — SegReliability study data*, version 1.1.1, Zenodo, [10.5281/zenodo.25565756](https://doi.org/10.5281/zenodo.25565756).
 
 The code is available under the [BSD 3-Clause License](LICENSE). [Data credits](docs/DATA_SOURCES.md) cover the example files and external datasets.

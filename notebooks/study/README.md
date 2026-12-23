@@ -4,7 +4,7 @@ If you want to check the main findings first, open [Recheck the study](../Rechec
 
 ## Choose a question
 
-The numbers identify the original Colab analyses. You can run each notebook on its own. **Data** means the study archive. **Wheel** means the exact Python package used for the BBBC013 measurements.
+The numbers identify the original Colab analyses. You can run each notebook on its own. **Data** means the study archive. **Wheel** means the original Python installer (a `.whl` file) used for the BBBC013 measurements.
 
 | What would you like to do? | Open | What you need |
 | --- | --- | --- |
@@ -21,11 +21,11 @@ The numbers identify the original Colab analyses. You can run each notebook on i
 ## Run a notebook in Colab
 
 1. Open a notebook in [Google Colab](https://colab.research.google.com/) and save a copy. Use a fresh CPU runtime. For 19A, a GPU can help.
-2. Upload only the inputs listed above using the **Files** panel. Place `SegReliability_data_v1.1.0.zip` in `/content`, or use the extracted folder of the same name without `.zip`. If you keep the archive on Drive, mount Drive and set `INPUT_DIR` to the folder that holds the ZIP or the extracted folder.
+2. Upload only the inputs listed above using the **Files** panel. Place [`SegReliability_data_v1.1.1.zip`](https://doi.org/10.5281/zenodo.25565756) in `/content`, or use the extracted folder of the same name without `.zip`. If you keep the archive on Drive, mount Drive and set `INPUT_DIR` to the folder that holds the ZIP or the extracted folder.
 3. For notebooks that use the wheel, put `segreliability-0.1.1rc1-py3-none-any.whl` from the [GitHub releases](https://github.com/mccruz07/segreliability/releases) in that same folder. The notebooks check the original file digest. Rebuilding a wheel can change its digest even when the source code is identical.
 4. Select **Runtime → Run all**. Save your copy with outputs and download the results before ending the session. In 18A, copy `/content/SegReliability_replay/regenerated` to your own storage if you want to keep the masks.
 
-Each notebook that reads the study archive verifies the checksums of the files it uses. These public copies start with empty outputs. They use the archived inputs independently, so editing a condition in 11A will not change 11B, 14A or 17A. To test a new experiment, keep the original checks and work in a separate copy with your own inputs and acceptance criteria.
+Use data version 1.1.1 for the revised documentation. The readers also accept version 1.1.0. They check the scientific files they read against the same fixed checksums in both editions. These public copies start with empty outputs. They use the archived inputs independently, so editing a condition in 11A will not change 11B, 14A or 17A. To test a new experiment, keep the original checks and work in a separate copy with your own inputs and acceptance criteria.
 
 ### Which images do I need?
 

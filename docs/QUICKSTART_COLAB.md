@@ -11,7 +11,7 @@ If you already installed the package locally, the [same example](../examples/01_
 
 ## Revisit a figure
 
-The [notebook index](../notebooks/README.md) lists the inputs for each result. Only upload material you are allowed to process in Colab. Keep local and restricted data private. The data ZIP and the Python wheel are different files.
+The [notebook index](../notebooks/README.md) lists the inputs for each result. Only upload material you are allowed to process in Colab. Keep local and restricted data private. You can download the [study data ZIP](https://doi.org/10.5281/zenodo.25565756) from Zenodo and the Python wheel from GitHub.
 
 Use a fresh session when switching between measurement environments. Save a copy with outputs and download the result files before disconnecting. Review the copy for personal paths or restricted images before you share it.
 
