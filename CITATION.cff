@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+title: SegReliability
+message: "If you use SegReliability, please cite the software and the associated methodological paper when available."
+type: software
+authors:
+  - family-names: Cruz
+    given-names: Mario Costa
+version: 0.1.1rc1
+license: BSD-3-Clause
+repository-code: https://github.com/mccruz07/segreliability
+abstract: >-
+  SegReliability is a Python library and command-line tool for testing how
+  segmentation errors affect quantitative microscopy measurements.
