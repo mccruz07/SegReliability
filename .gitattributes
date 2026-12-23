@@ -1,0 +1,7 @@
+* text=auto
+*.py text eol=lf
+*.md text eol=lf
+*.cppipe text eol=lf
+*.ipynb text eol=lf
+*.tif binary
+tests/data/** -text
