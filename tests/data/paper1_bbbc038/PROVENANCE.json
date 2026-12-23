@@ -1,0 +1,16 @@
+{
+  "derivation": "Reference fixtures are selected from existing frozen outputs, not regenerated with the corrected implementation. CSV values are parsed and rewritten only for the selected rows/columns.",
+  "files": {
+    "archived_shift_L1.tif": "4df3df59dd74554008a8e8f7424a5448d37a91d7ecf70952c0c78de338e7c14f",
+    "metric_column_mapping.json": "4aeedcfbe5e2077d58ebf673163b58c0f780b1f92cedd66d4fe1d0af272ea5a7",
+    "full_profile_consolidation_FREEZE_v0.2.json": "51d86b7e0f861470dc57d975fd8b2f007f13061add040d8fda43384ba200133c",
+    "archived_microvalidation_objects.csv": "64232ec5f62559186f38f2e4eae624d877891d22fabf7c322f3ea8f0102e7af8",
+    "sample_archived_metrics.csv": "e59f3cf45bfea7779868329fb81b56f585f5963b75d4cfd51b74a2c432a587d8",
+    "archived_13_median_profiles.csv": "b9f308f1f3bb23348ec97d99056f1f818ed51a52f2bda2cb7170ade14ac286df",
+    "sample_gt.tif": "8b1e588f718c126b215786ec44ee3ce2138cdefb03429bedd009c55b13373f79"
+  },
+  "dataset": "BBBC038v1",
+  "url": "https://bbbc.broadinstitute.org/BBBC038",
+  "license_of_source": "CC0-1.0",
+  "sample_id": "00071198d059ba7f5914a526d124d28e6d010c92466da21d4a04cd5413362552"
+}

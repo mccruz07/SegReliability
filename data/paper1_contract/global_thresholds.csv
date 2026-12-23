@@ -1,0 +1,5 @@
+context,threshold
+BBBC038_nucleus,0.8478921743914181
+LIVECell_cell,0.7216147322416397
+TissueNet_cell,0.8280000000000001
+TissueNet_nucleus,0.8220000000000001

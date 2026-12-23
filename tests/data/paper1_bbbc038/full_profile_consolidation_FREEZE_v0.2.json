@@ -1,0 +1,63 @@
+{
+  "stage": "07G-1",
+  "finalization_stage": "07G-1B",
+  "version": "v0.2",
+  "purpose": "Full profile-level consolidation of CellProfiler downstream measurements",
+  "aggregation": {
+    "primary": "median",
+    "secondary": "mean",
+    "valid_measurement_count": "nvalid"
+  },
+  "nonfinite_policy": "Positive and negative infinity converted to missing values for aggregation; never imputed to zero.",
+  "zero_object_policy": "Zero-object segmentations are preserved as explicit catastrophic measurement failures without object-level profiles.",
+  "metadata_value_policy": "Metadata_Value preserved explicitly as string metadata to prevent cross-context Parquet type inference.",
+  "expected_total_image_sets": 18860,
+  "observed_total_image_sets": 18860,
+  "unique_image_set_keys": 18860,
+  "zero_object_sets": 23,
+  "measurement_profiles_available": 18837,
+  "contexts": {
+    "BBBC038_nucleus": {
+      "image_sets": 4100,
+      "zero_object_sets": 5,
+      "profile_available": 4095,
+      "status": "PASS"
+    },
+    "LIVECell_cell": {
+      "image_sets": 4920,
+      "zero_object_sets": 0,
+      "profile_available": 4920,
+      "status": "PASS"
+    },
+    "TissueNet_cell": {
+      "image_sets": 4920,
+      "zero_object_sets": 3,
+      "profile_available": 4917,
+      "status": "PASS"
+    },
+    "TissueNet_nucleus": {
+      "image_sets": 4920,
+      "zero_object_sets": 15,
+      "profile_available": 4905,
+      "status": "PASS"
+    }
+  },
+  "global_checks": {
+    "total image sets == 18860": true,
+    "unique ImageSetKeys == 18860": true,
+    "no duplicate ImageSetKeys": true,
+    "zero-object sets == 23": true,
+    "profile available == 18837": true,
+    "four contexts present": true,
+    "all context-level checks pass": true,
+    "Metadata_Value is explicit string": true
+  },
+  "parquet_roundtrip_checks": {
+    "roundtrip rows == 18860": true,
+    "roundtrip unique keys == 18860": true,
+    "roundtrip zero-object == 23": true,
+    "roundtrip available == 18837": true
+  },
+  "final_pass": true,
+  "status": "FULL_PROFILE_CONSOLIDATION_FROZEN_PASS"
+}

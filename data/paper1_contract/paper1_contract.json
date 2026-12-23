@@ -1,0 +1,64 @@
+{
+  "primary_contract": {
+    "segmentation_metric": "PQ50",
+    "distortion_metric": "mean_sre",
+    "sre_tolerance": 0.2,
+    "target_reliability": 0.95,
+    "synthetic_bootstrap_cluster": "pair_key",
+    "prospective_bootstrap_cluster": "context_uid",
+    "bootstrap_iterations": 300,
+    "random_seed": 42,
+    "object_aggregation": "median",
+    "threshold_refitting_on_prospective_data": false
+  },
+  "expected_counts": {
+    "synthetic_perturbations": 18400,
+    "synthetic_continuous_profiles": 18377,
+    "synthetic_catastrophic_measurement_failures": 23,
+    "prospective_predictions": 17480,
+    "prospective_continuous_endpoints": 17012,
+    "prospective_true_catastrophic_zero_object": 348,
+    "prospective_zero_gt_not_applicable": 120,
+    "prospective_non_evaluable": 0
+  },
+  "global_thresholds": {
+    "BBBC038_nucleus": 0.8478921743914181,
+    "LIVECell_cell": 0.7216147322416397,
+    "TissueNet_cell": 0.8280000000000001,
+    "TissueNet_nucleus": 0.8220000000000001
+  },
+  "family_thresholds": {
+    "BBBC038_nucleus": {
+      "AreaShape": 0.807563,
+      "Granularity": 0.978715,
+      "Intensity": 0.812481,
+      "Neighbors": 0.981666,
+      "RadialDistribution": 0.78494,
+      "Texture": 0.914779
+    },
+    "LIVECell_cell": {
+      "AreaShape": 0.608303,
+      "Granularity": 0.975074,
+      "Intensity": 0.669929,
+      "Neighbors": 0.903509,
+      "RadialDistribution": 0.53475,
+      "Texture": 0.727578
+    },
+    "TissueNet_cell": {
+      "AreaShape": 0.752,
+      "Granularity": 0.897,
+      "Intensity": 0.812,
+      "Neighbors": 0.896,
+      "RadialDistribution": 0.814,
+      "Texture": 0.848
+    },
+    "TissueNet_nucleus": {
+      "AreaShape": 0.758,
+      "Granularity": 0.904,
+      "Intensity": 0.812,
+      "Neighbors": 0.903,
+      "RadialDistribution": 0.78,
+      "Texture": 0.823
+    }
+  }
+}
