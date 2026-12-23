@@ -1,0 +1,36 @@
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.coverage
+htmlcov/
+.venv/
+venv/
+dist/
+build/
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+*.parquet
+*.tif
+*.tiff
+
+# Two small public label arrays support the regression tests.
+!tests/data/paper1_bbbc038/sample_gt.tif
+!tests/data/paper1_bbbc038/archived_shift_L1.tif
+
+# Keep downloads, credentials and local results out of Git.
+*.whl
+*.zip
+*.sqlite
+*.db
+.env
+.env.*
+*.pem
+*.key
+credentials.json
+token.json
+/SegReliability_data_*/
+/results/
+/outputs/
+/inputs/
